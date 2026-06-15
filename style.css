@@ -9,17 +9,18 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(135deg, #92d5df 0%, #4b9ba2 100%);
+    background: rgb(223, 211, 211);
     font-family: Arial, Helvetica, sans-serif;
     margin-top: 25px;
     margin-bottom: 25px;
 }
 
+
 .profile-card {
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 320px;
+    max-width: 450px;
     width: 100%;
     background-color: #ffffff;
     border: 2px solid black;
