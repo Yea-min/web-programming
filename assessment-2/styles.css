@@ -1,0 +1,114 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #23346e, #0c0c0c);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(24, 38, 74, 0.15);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #23395b;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: 600;
+  color: #33415c;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"] {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #6c8cff;
+  outline-offset: 1px;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 2px;
+}
+
+.checkbox-group label {
+  font-weight: 500;
+}
+
+button {
+  margin-top: 8px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #3557d7;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2947b3;
+}
+
+.error-message {
+  min-height: 16px;
+  color: #d7263d;
+  font-size: 13px;
+}
+
+.success-message {
+  min-height: 20px;
+  margin: 4px 0 0;
+  color: #15803d;
+  font-weight: 700;
+}
+
+.form-group.invalid input[type="text"],
+.form-group.invalid input[type="email"],
+.form-group.invalid input[type="password"],
+.form-group.invalid input[type="number"],
+.form-group.invalid input[type="tel"] {
+  border-color: #d7263d;
+}

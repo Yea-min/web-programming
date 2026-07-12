@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Registration Form</h1>
+      <form id="registrationForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" />
+          <span class="error-message" data-error-for="fullName"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" />
+          <span class="error-message" data-error-for="email"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" />
+          <span class="error-message" data-error-for="password"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" />
+          <span class="error-message" data-error-for="confirmPassword"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input id="age" name="age" type="number" min="18" max="60" />
+          <span class="error-message" data-error-for="age"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" />
+          <span class="error-message" data-error-for="phone"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="radio-group" role="radiogroup" aria-label="Gender">
+            <label><input type="radio" name="gender" value="male" /> Male</label>
+            <label><input type="radio" name="gender" value="female" /> Female</label>
+            <label><input type="radio" name="gender" value="other" /> Other</label>
+          </div>
+          <span class="error-message" data-error-for="gender"></span>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input id="terms" name="terms" type="checkbox" />
+            I accept the Terms and Conditions.
+          </label>
+          <span class="error-message" data-error-for="terms"></span>
+        </div>
+
+        <button type="submit">Register</button>
+        <p id="formSuccess" class="success-message" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
